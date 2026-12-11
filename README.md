@@ -22,8 +22,7 @@ Le détail complet de cette démarche — preuves, chiffres, interprétation —
 ```
 .
 ├── data/
-│   └── 01_echantillonnage_stratifie.ipynb   # Échantillonnage stratifié (contrainte RAM)
-├── eda/
+│   ├── 01_echantillonnage_stratifie.ipynb   # Échantillonnage stratifié (contrainte RAM)
 │   ├── 02_qualite_donnees.ipynb             # Contrôle qualité (manquants, doublons, outliers)
 │   └── 03_eda_detaillee.ipynb               # Analyse exploratoire (5 axes)
 ├── features/
@@ -41,9 +40,7 @@ Le détail complet de cette démarche — preuves, chiffres, interprétation —
 ├── notebooks/
 │   └── projet_complet_fraude.ipynb          # Notebook unique regroupant tout le pipeline
 ├── docs/
-│   ├── note_methodologique_revisee.docx     # Diagnostic complet (11 preuves)
-│   ├── rapport_technique.docx               # Rapport technique (5-10 pages)
-│   └── presentation_fraude.pptx             # Support de soutenance
+│   └── rapport_technique.docx               # Rapport technique (5-10 pages)
 ├── app.py                         # Interface Gradio de démonstration
 ├── modele_xgboost_optimise.joblib # Modèle final entraîné (généré par 08_optimisation_hyperparametres.ipynb)
 ├── requirements.txt               # Dépendances Python
@@ -77,8 +74,8 @@ Les notebooks sont conçus pour être exécutés **dans l'ordre numéroté** (01
 | Étape | Notebook | Sortie |
 |---|---|---|
 | 1 | `data/01_echantillonnage_stratifie.ipynb` | Échantillon stratifié (~1,4M lignes, 100% fraude conservée) |
-| 2 | `eda/02_qualite_donnees.ipynb` | Contrôle qualité |
-| 3 | `eda/03_eda_detaillee.ipynb` | Analyse exploratoire (5 axes) |
+| 2 | `data/02_qualite_donnees.ipynb` | Contrôle qualité |
+| 3 | `data/03_eda_detaillee.ipynb` | Analyse exploratoire (5 axes) |
 | 4 | `features/04_feature_engineering.ipynb` | Dataset avec features dérivées |
 | 5 | `features/05_split_train_val_test.ipynb` | X_train / X_val / X_test / y_train / y_val / y_test |
 | 6 | `models/06_comparaison_modeles.ipynb` | Tableau comparatif 12 combinaisons |
